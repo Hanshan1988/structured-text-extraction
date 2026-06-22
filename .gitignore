@@ -1,0 +1,6 @@
+# data files
+*.json
+*.jsonl
+
+# Mac
+.DS_Store
